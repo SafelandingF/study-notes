@@ -3,6 +3,8 @@
 > 一款基于 **Vue 3 + Vant** 与 **Go + Gin** 的移动端 H5 轻量笔记应用，灵感来源于 [Memos](https://github.com/usememos/memos)。
 >
 > 《移动终端程序设计》课程结课作业 · 东北大学秦皇岛分校计算机与通信工程学院。
+>
+> 📦 **代码仓库**：<https://github.com/SafelandingF/study-notes>
 
 ## 一、项目特色
 
